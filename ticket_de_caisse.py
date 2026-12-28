@@ -23,7 +23,7 @@ def main():
 
     print(f"{quantite} x {article}")
     print(f"Total   : {total:.2f} DH")
-    print(f"Remis   : {discount:.2f} DH")
+    print(f"Remise   : {discount:.2f} DH")
     print(f"A payer : {total - discount:.2f} DH")
 
 main()
